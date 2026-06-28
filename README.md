@@ -1,10 +1,10 @@
-# Band Review / X32 Cut
+﻿# Band Review / X32 Cut
 
 Band Review je sada nastroju pro zpracovani multitrack zaznamu z Behringer X-Live a pro sdileni vysledku s kapelou.
 
 Repository obsahuje kompletni pripraveny balik:
 
-- `Program_portable/` - portable Windows aplikace X32 Cut.
+- `Program_portable/` - portable Windows aplikace X32 Cut.`r`n- `X32_Cut_Portable_2026-06-28.zip` - ZIP balicek portable aplikace pro koncoveho uzivatele.
 - `Web_rozcestnik/` - webovy rozcestnik pro Band Review projekty.
 - `Dokumentace/` - navod k instalaci, pouziti a FTP nasazeni.
 - `README_START_ZDE.txt` - hlavni rychly navod.
