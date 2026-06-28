@@ -1,0 +1,10 @@
+{
+  "name": "Band Review",
+  "short_name": "Band Review",
+  "description": "X32 multitrack Band Review",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16191d",
+  "theme_color": "#16191d"
+}

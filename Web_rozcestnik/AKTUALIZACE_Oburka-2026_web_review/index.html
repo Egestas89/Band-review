@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16191d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Band Review</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="activation" class="activation">
+    <div class="activation-inner">
+      <p>Multitrack Band Review</p>
+      <button id="activateButton" class="primary">Spustit Band Review</button>
+      <span>Zvuk lze aktivovat pouze akc&iacute; u&#382;ivatele.</span>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div>
+      <span class="eyebrow">X32 Band Review</span>
+      <h1 id="projectName">Na&#269;&iacute;t&aacute;m projekt...</h1>
+    </div>
+    <div class="offline-actions">
+      <button id="downloadButton">St&aacute;hnout do telefonu</button>
+      <button id="deleteButton">Smazat data z telefonu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="transport" aria-label="P&#345;ehr&aacute;v&aacute;n&iacute;">
+      <div class="song-heading">
+        <div>
+          <span id="songNumber">Skladba</span>
+          <h2 id="songName">Vyberte skladbu</h2>
+        </div>
+        <output id="timeDisplay">00:00 / 00:00</output>
+      </div>
+      <canvas id="waveform" height="96" aria-label="Waveform skladby"></canvas>
+      <input id="seekSlider" class="seek" type="range" min="0" max="1" value="0" step="0.01" aria-label="Pozice p&#345;ehr&aacute;v&aacute;n&iacute;">
+      <div class="transport-buttons">
+        <button id="playButton" class="primary">Play</button>
+        <button id="pauseButton">Pause</button>
+        <button id="stopButton">Stop</button>
+        <button id="downloadMixButton">St&aacute;hnout mix jako MP3</button>
+        <button id="downloadAllMixesButton">St&aacute;hnout v&scaron;e jako MP3</button>
+        <label class="auto-next"><input id="autoNext" type="checkbox" checked> Automaticky p&#345;ehr&aacute;t dal&scaron;&iacute; skladbu</label>
+      </div>
+      <div id="status" class="status" role="status">Klikn&#283;te na &bdquo;Spustit Band Review&ldquo;.</div>
+      <div id="cacheProgress" class="cache-progress" hidden>
+        <progress id="progressBar" max="100" value="0"></progress>
+        <span id="progressText"></span>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <nav class="songs-panel" aria-label="Seznam skladeb">
+        <h2>Skladby</h2>
+        <div id="songList" class="song-list"></div>
+      </nav>
+
+      <section class="mixer">
+        <div class="mixer-header">
+          <h2>Mix</h2>
+          <div class="master-controls">
+            <label>Master
+              <input id="masterGain" type="range" min="-24" max="12" value="0" step="0.5">
+              <output id="masterValue">0.0 dB</output>
+            </label>
+            <label class="check"><input id="limiter" type="checkbox" checked> Limiter</label>
+          </div>
+        </div>
+        <div id="trackList" class="track-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <template id="trackTemplate">
+    <div class="track-row">
+      <div class="track-title">
+        <strong class="track-channel"></strong>
+        <span class="track-name"></span>
+      </div>
+      <label class="gain-control">Gain
+        <input class="track-gain" type="range" min="-60" max="12" step="0.5">
+        <output class="track-gain-value"></output>
+      </label>
+      <button class="track-mute" aria-pressed="false">Mute</button>
+      <button class="track-solo" aria-pressed="false">Solo</button>
+      <label class="pan-control">Pan
+        <input class="track-pan" type="range" min="-100" max="100" step="1">
+        <output class="track-pan-value"></output>
+      </label>
+    </div>
+  </template>
+
+  <script src="./lame.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

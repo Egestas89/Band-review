@@ -1,0 +1,15 @@
+RYCHLY START
+
+1. Program spustite:
+   Program_portable/Start_X32_Cut.bat
+
+2. Webovy rozcestnik nahrajete na FTP:
+   obsah slozky Web_rozcestnik -> /review/
+
+3. Web Band Review exporty vkladejte na FTP do:
+   /review/Akce/Nazev-akce/
+
+4. Lokalni test rozcestniku:
+   Web_rozcestnik/Start_Rozcestnik_Local.bat
+
+5. Po uploadu webu v prohlizeci pouzijte Ctrl+F5.

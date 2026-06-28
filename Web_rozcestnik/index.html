@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a1e">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <title>Band Review</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./mark.svg" alt="" width="40" height="40">
+      <div>
+        <p class="eyebrow">X32 Cut</p>
+        <h1>Band Review</h1>
+      </div>
+    </div>
+    <span id="eventCount" class="count" aria-live="polite">Na&#269;&#237;t&#225;m...</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="pageTitle">
+      <p class="eyebrow">P&#345;ehled akc&#237;</p>
+      <h2 id="pageTitle">Vyberte koncert</h2>
+      <p>Otev&#345;ete p&#345;&#237;slu&#353;n&#253; Band Review projekt a poslechn&#283;te si jednotliv&#233; skladby nebo vlastn&#237; mix.</p>
+    </section>
+
+    <section aria-label="Dostupn&#233; akce">
+      <div id="eventList" class="event-list" hidden></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <strong>Zat&#237;m zde nen&#237; &#382;&#225;dn&#225; akce.</strong>
+        <span>P&#345;idejte exportovan&#253; Band Review projekt do slo&#382;ky <code>Akce</code>.</span>
+      </div>
+      <div id="errorState" class="empty-state error" hidden>
+        <strong>Seznam akc&#237; se nepoda&#345;ilo na&#269;&#237;st.</strong>
+        <span>Ov&#283;&#345;te soubor <code>projects.php</code>, p&#345;&#237;padn&#283; ru&#269;n&#283; upravte <code>projects.json</code>.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>Band Review &middot; X32 Cut</footer>
+</body>
+</html>

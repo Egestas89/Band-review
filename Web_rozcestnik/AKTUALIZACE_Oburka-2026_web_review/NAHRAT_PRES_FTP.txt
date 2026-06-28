@@ -1,0 +1,18 @@
+AKTUALIZACE WEB BAND REVIEW - Oburka-2026
+
+Nahrajte obsah teto slozky do:
+/www/subdom/review/Akce/Oburka-2026/
+
+Na FTP prepisujte pouze tyto soubory:
+index.html
+app.js
+style.css
+service-worker.js
+README.txt
+
+Nenahravejte znovu slozku audio.
+Nenahravejte znovu data.json, manifest.json ani lame.min.js, pokud uz tam jsou.
+
+Po uploadu v prohlizeci pouzijte Ctrl+F5.
+Pokud byl web ulozen offline v telefonu, kliknete v aplikaci na Smazat data z telefonu a potom znovu Stahnout do telefonu.
+Pri prvnim hromadnem stazeni muze prohlizec pozadat o povoleni vice souboru.
