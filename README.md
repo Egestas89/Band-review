@@ -4,13 +4,14 @@ Band Review je sada nastroju pro zpracovani multitrack zaznamu z Behringer X-Liv
 
 Repository obsahuje kompletni pripraveny balik:
 
-- `Program_portable/` - portable Windows aplikace X32 Cut.`r`n- `X32_Cut_Portable_2026-06-28.zip` - ZIP balicek portable aplikace pro koncoveho uzivatele.
+- `Program_portable/` - portable Windows aplikace X32 Cut.
+- `X32_Cut_Portable_2026-06-28_v2.zip` - aktualni ZIP balicek portable aplikace pro koncoveho uzivatele.
+- `X32_Cut_Portable_2026-06-28.zip` - predchozi ZIP balicek.
 - `Web_rozcestnik/` - webovy rozcestnik pro Band Review projekty.
 - `Dokumentace/` - navod k instalaci, pouziti a FTP nasazeni.
 - `README_START_ZDE.txt` - hlavni rychly navod.
 - `Spustit_X32_Cut.bat` - spusteni portable programu z root slozky.
 - `Spustit_rozcestnik_lokalne.bat` - lokalni spusteni weboveho rozcestniku.
-
 ## Rychly start
 
 ### Windows aplikace
@@ -82,3 +83,5 @@ The repository includes:
 - documentation,
 - batch launchers,
 - Git LFS tracked runtime binaries.
+
+
